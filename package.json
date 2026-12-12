@@ -1,0 +1,34 @@
+{
+  "name": "pluma-lang",
+  "displayName": "Pluma Language Support",
+  "description": "Language support for the Pluma programming language",
+  "version": "0.0.1",
+  "publisher": "pluma-lang",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pluma-lang/pluma-vscode.git"
+  },
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "pluma",
+      "aliases": ["Pluma", "pluma"],
+      "extensions": [".pluma"],
+      "configuration": "./language-configuration.json"
+    }],
+    "snippets": [{
+        "language": "pluma",
+        "path": "./snippets/pluma.json"
+    }],
+    "grammars": [{
+      "language": "pluma",
+      "scopeName": "source.pluma",
+      "path": "./syntaxes/pluma.tmLanguage.json"
+    }]
+  }
+}
