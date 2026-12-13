@@ -2,7 +2,7 @@
   "name": "pluma-lang",
   "displayName": "Pluma Language Support",
   "description": "Language support for the Pluma programming language",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "pluma-lang",
   "repository": {
     "type": "git",

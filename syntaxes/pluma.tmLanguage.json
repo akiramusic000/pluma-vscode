@@ -7,9 +7,20 @@
             "match": "#.*$"
         },
         {
-            "name": "string.quoted.pluma",
-            "begin": "(\")|(')",
-            "end": "(\")|(')",
+            "name": "string.double_quoted.pluma",
+            "begin": "(\")",
+            "end": "(\")",
+            "patterns": [
+                {
+                    "name": "constant.character.escape.pluma",
+                    "match": "\\\\."
+                }
+            ]
+        },
+        {
+            "name": "string.single_quoted.pluma",
+            "begin": "(')",
+            "end": "(')",
             "patterns": [
                 {
                     "name": "constant.character.escape.pluma",
