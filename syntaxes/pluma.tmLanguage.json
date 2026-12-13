@@ -18,17 +18,6 @@
             ]
         },
         {
-            "name": "string.single_quoted.pluma",
-            "begin": "(')",
-            "end": "(')",
-            "patterns": [
-                {
-                    "name": "constant.character.escape.pluma",
-                    "match": "\\\\."
-                }
-            ]
-        },
-        {
             "name": "string.quoted.single.pluma",
             "begin": "'",
             "end": "'"
